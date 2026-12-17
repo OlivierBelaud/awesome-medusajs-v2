@@ -1,6 +1,8 @@
 # Awesome MedusaJS V2 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A directory of plugins, storefronts, and implementation teams for building with Medusa v2. Maintained by Olivier Belaud.
+Medusa is an open-source commerce platform for building custom stores and marketplaces.
+
+Find a plugin for Medusa v2, choose a storefront starter, or see how teams built production stores. Maintained by Olivier Belaud.
 
 ## Contents
 
@@ -424,7 +426,9 @@ The linked cases describe what went live and credit the people or teams who cont
 
 ## Contributing
 
-Open an issue or pull request to suggest an entry, share a project, or correct a compatibility claim. Include a public source for the change. [Contribution guide](CONTRIBUTING.md)
+[Suggest a resource](https://github.com/OlivierBelaud/awesome-medusajs-v2/issues/new?template=resource.md) · [Share a production project](https://github.com/OlivierBelaud/awesome-medusajs-v2/issues/new?template=project.md) · [Correct a listing](https://github.com/OlivierBelaud/awesome-medusajs-v2/issues/new?template=correction.md)
+
+Include a public source for the change. For direct edits, see the [contribution guide](CONTRIBUTING.md).
 
 [dtc-starter]: https://github.com/medusajs/dtc-starter
 [storefront-guide]: https://docs.medusajs.com/resources/storefront-development
